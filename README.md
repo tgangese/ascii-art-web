@@ -1,4 +1,3 @@
-
 # ASCII Art Web
 
 ## Description
@@ -39,7 +38,7 @@ ascii-art-web/
 
 ## Authors
 
-* GANGASE TERKULA
+* GANGESE TERKULA
 
 ## Usage
 
